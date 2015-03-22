@@ -2,7 +2,7 @@
 
 The Google Maps package provides a set of modules, javascript and images for providing an export to Google Earth. Many types of data can be exported including Lists, small group membership, tag membership, areas. Once loaded into Google Earth each person is represented by a visual pin on the map. If you click on the pin you will receive more information about that specific person. Below is a sample screenshot of what a person looks like.
 
-![](/attachments/download/31)
+![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/SamplePerson.png)
 
 # Requirements[&para;](#Requirements)
 
@@ -24,7 +24,7 @@ This is a kind of hacked together module. It provides an extremely simple purpos
 
 The Area Picker provides a graphical map view for the user to see and view the defined small group areas. This module is meant to be used in conjunction with the Google Group Locator module. The user would be redirected to the group locator with the filter automatically set to show just those small groups in the selected area.
 
-![](/attachments/download/149)
+![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/AreaPicker.png)
 
 ### Module Settings[&para;](#Module-Settings)
 
@@ -36,7 +36,7 @@ The Area Picker provides a graphical map view for the user to see and view the d
 
 This is a small group locator module built around the live Google Map view. It provides both a graphical view (the map) and an optional list view of all the groups. You can enter an address and distance to filter the groups to those in your area and you can also filter the groups by various attributes. This module does not provide a direct sign up, but you can link the module to another page that will provide signup, either through "direct" sign up or an e-mail form to the group leader.
 
-![](/attachments/download/92)
+![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/GroupLocatorSample.png)
 
 ### Module Settings[&para;](#Module-Settings-2)
 
@@ -94,19 +94,19 @@ This module generates the Javascript and (via jQuery) HTML needed to generate th
 
 ### Module Types[&para;](#Module-Types)
 
-*   Area Detail ![](/attachments/download/91)
+*   Area Detail ![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/AreaDetail.png)
 Provides a link that shows all individuals, families, or small groups that live in the currently selected area.
 
-*   List Report View ![List Report View](/attachments/download/19 "List Report View")
+*   List Report View ![List Report View](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/Screen_shot_2010-03-28_at_9.29.29_PM.png "List Report View")
 Provides a way to view the individuals found in the results of a list report.
 
-*   Small Group Cluster Tab Control ![](/attachments/download/22)
+*   Small Group Cluster Tab Control ![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/SmallGroupClusterTabControl.png)
 View all of the members of all small groups underneath the currently viewed cluster. Can also view small groups below the current cluster level.
 
-*   Small Group Tab Control ![](/attachments/download/23)
+*   Small Group Tab Control ![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/SmallGroupTabControl.png)
 View all of the active members of the currently viewed small group.
 
-*   Profile Tab Control ![](/attachments/download/24)
+*   Profile Tab Control ![](https://raw.githubusercontent.com/RefreshCache/arena-hdc-googlemaps/downloads/misc/ProfileTabControl.png)
 View all of the active members of the currently viewed tag.
 
 # Security Considerations[&para;](#Security-Considerations)
